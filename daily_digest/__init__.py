@@ -1,0 +1,1 @@
+"""Automated daily digest package."""
