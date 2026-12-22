@@ -1,0 +1,11 @@
+order_id,date,region,category,product,units_sold,unit_price,revenue
+1001,2026-12-01,North,Electronics,Wireless Mouse,12,24.99,299.88
+1002,2026-12-01,West,Office,Standing Desk,2,349.00,698.00
+1003,2026-12-02,South,Electronics,USB-C Hub,18,39.50,711.00
+1004,2026-12-02,East,Accessories,Laptop Sleeve,25,19.99,499.75
+1005,2026-12-03,North,Office,Ergonomic Chair,3,279.00,837.00
+1006,2026-12-03,West,Electronics,Mechanical Keyboard,7,119.00,833.00
+1007,2026-12-04,South,Accessories,Monitor Stand,9,45.00,405.00
+1008,2026-12-04,East,Electronics,Webcam HD,10,69.99,699.90
+1009,2026-12-05,North,Accessories,Desk Mat,30,15.00,450.00
+1010,2026-12-05,West,Office,LED Desk Lamp,,34.99,
